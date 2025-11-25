@@ -1,0 +1,15 @@
+{
+  "title": "Star Wars Goodlands",
+  "id": "star-wars-goodlands",
+  "system": "dnd5e",
+  "joinTheme": "default",
+  "coreVersion": "12.343",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12.343"
+  },
+  "systemVersion": "4.3.9",
+  "lastPlayed": "Sun Jul 27 2025 11:20:01 GMT+0000 (Coordinated Universal Time)",
+  "playtime": 4061957,
+  "background": "https://i.ibb.co/cKYf9d7j/Imagen-Fondo-Goodlands.webp"
+}

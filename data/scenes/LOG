@@ -1,0 +1,24 @@
+2025/07/23-08:07:17.624645 727b82000640 Recovering log #193
+2025/07/23-08:07:17.631525 727b82000640 Delete type=0 #193
+2025/07/23-08:07:17.631556 727b82000640 Delete type=3 #191
+2025/07/24-16:07:28.004173 727b7b600640 Level-0 table #199: started
+2025/07/24-16:07:28.038768 727b7b600640 Level-0 table #199: 1408415 bytes OK
+2025/07/24-16:07:28.040823 727b7b600640 Delete type=0 #197
+2025/07/24-17:18:54.837642 727b7b600640 Compacting 1@1 + 1@2 files
+2025/07/24-17:18:54.859187 727b7b600640 Generated table #200@1: 1877 keys, 588593 bytes
+2025/07/24-17:18:54.859197 727b7b600640 Compacted 1@1 + 1@2 files => 588593 bytes
+2025/07/24-17:18:54.860737 727b7b600640 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/07/24-17:18:54.860845 727b7b600640 Delete type=2 #199
+2025/07/24-17:18:54.861144 727b7b600640 Delete type=2 #195
+2025/07/27-11:20:02.420140 727b7b600640 Level-0 table #202: started
+2025/07/27-11:20:02.444202 727b7b600640 Level-0 table #202: 912662 bytes OK
+2025/07/27-11:20:02.446453 727b7b600640 Delete type=0 #198
+2025/07/27-11:20:02.447084 727b7b600640 Manual compaction at level-0 from '!scenes!2Y8AHW5FNCe9uY4o' @ 72057594037927935 : 1 .. '!scenes.walls!xUWkjLZvrCBzZqoK.zec3LaEh7tZXZh94' @ 0 : 0; will stop at (end)
+2025/07/27-11:20:02.447116 727b7b600640 Manual compaction at level-1 from '!scenes!2Y8AHW5FNCe9uY4o' @ 72057594037927935 : 1 .. '!scenes.walls!xUWkjLZvrCBzZqoK.zec3LaEh7tZXZh94' @ 0 : 0; will stop at '!scenes.tokens.delta.items.effects!yNefEI48q1tPoJmL.jzcATkUFb17EBk4u.ApxzjFKQAsoMCbA3.R2Py11f1C2FuSm2R.vBoyESbMLW2EOVAO' @ 54574 : 0
+2025/07/27-11:20:02.447120 727b7b600640 Compacting 1@1 + 1@2 files
+2025/07/27-11:20:02.465249 727b7b600640 Generated table #203@1: 1883 keys, 590383 bytes
+2025/07/27-11:20:02.465267 727b7b600640 Compacted 1@1 + 1@2 files => 590383 bytes
+2025/07/27-11:20:02.466579 727b7b600640 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/07/27-11:20:02.466666 727b7b600640 Delete type=2 #200
+2025/07/27-11:20:02.466833 727b7b600640 Delete type=2 #202
+2025/07/27-11:20:02.467091 727b7b600640 Manual compaction at level-1 from '!scenes.tokens.delta.items.effects!yNefEI48q1tPoJmL.jzcATkUFb17EBk4u.ApxzjFKQAsoMCbA3.R2Py11f1C2FuSm2R.vBoyESbMLW2EOVAO' @ 54574 : 0 .. '!scenes.walls!xUWkjLZvrCBzZqoK.zec3LaEh7tZXZh94' @ 0 : 0; will stop at (end)
